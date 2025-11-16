@@ -158,8 +158,3 @@ function generateRedactedPdfBase64(tempFolder) {
     return { tempDocId: tempDocId };
   }
 }
-
-// NOTE: This is the entry point for time-driven triggers.
-function createRedactedResume() {
-  syncRedactedResume();
-}
